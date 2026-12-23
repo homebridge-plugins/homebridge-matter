@@ -7,6 +7,7 @@ All notable changes to `@homebridge-plugins/homebridge-matter` will be documente
 ### Changed
 
 - chore(deps): dependency updates
+- docs(ui): correct the homebridge version on the support tab, and link two more guides
 
 ## v1.8.1 (2026-11-14)
 
