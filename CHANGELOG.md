@@ -2,7 +2,7 @@
 
 All notable changes to `@homebridge-plugins/homebridge-matter` will be documented in this file.
 
-## v1.8.2 (Pending Release)
+## v1.8.2 (2026-12-27)
 
 ### Changed
 
