@@ -1,5 +1,5 @@
 <p align="center">
-   <a href="https://github.com/homebridge-plugins/homebridge-matter"><img alt="Homebridge Verified" src="https://raw.githubusercontent.com/homebridge-plugins/homebridge-matter/latest/branding/Homebridge_x_Matter.png" width="600px"></a>
+   <a href="https://github.com/homebridge-plugins/homebridge-matter"><img alt="homebridge-matter" src="https://raw.githubusercontent.com/homebridge-plugins/homebridge-matter/latest/branding/Homebridge_x_Matter.png" width="600px"></a>
 </p>
 <span align="center">
 
@@ -9,7 +9,7 @@ Homebridge plugin to showcase examples of Matter devices in Homebridge.
 
 [![npm](https://img.shields.io/npm/v/@homebridge-plugins/homebridge-matter/latest?label=latest)](https://www.npmjs.com/package/@homebridge-plugins/homebridge-matter)
 [![npm](https://img.shields.io/npm/v/@homebridge-plugins/homebridge-matter/beta?label=beta)](https://github.com/homebridge-plugins/homebridge-matter/wiki/Beta-Version)<br>
-[![verified-by-homebridge](https://img.shields.io/badge/homebridge-verified-blueviolet?color=%23491F59&style=flat)](https://github.com/homebridge/homebridge/wiki/Verified-Plugins)<br>
+[![certified-by-homebridge](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/homebridge/plugins/latest/assets/badges/@homebridge-plugins/homebridge-matter.json&style=flat)](https://github.com/homebridge/plugins/wiki/Certified-by-Homebridge)<br>
 [![npm](https://img.shields.io/npm/dt/@homebridge-plugins/homebridge-matter)](https://www.npmjs.com/package/@homebridge-plugins/homebridge-matter)
 [![Discord](https://img.shields.io/discord/432663330281226270?color=728ED5&logo=discord&label=hb-discord)](https://discord.com/channels/432663330281226270/742733745743855627)
 
