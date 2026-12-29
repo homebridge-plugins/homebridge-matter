@@ -13,16 +13,16 @@ export function getMatter(api: API): MatterAPI {
   return api.matter
 }
 
-export type MatterStatusKind
-  = | 'Busy'
-    | 'ConstraintError'
-    | 'Failure'
-    | 'InvalidAction'
-    | 'InvalidInState'
-    | 'NotFound'
-    | 'PermissionDenied'
-    | 'ResourceExhausted'
-    | 'Timeout'
+export type MatterStatusKind =
+  | 'Busy'
+  | 'ConstraintError'
+  | 'Failure'
+  | 'InvalidAction'
+  | 'InvalidInState'
+  | 'NotFound'
+  | 'PermissionDenied'
+  | 'ResourceExhausted'
+  | 'Timeout'
 
 /**
  * Build a Matter protocol status error to throw from a cluster handler.

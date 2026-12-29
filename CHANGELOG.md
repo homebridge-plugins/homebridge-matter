@@ -7,6 +7,7 @@ All notable changes to `@homebridge-plugins/homebridge-matter` will be documente
 ### Changed
 
 - docs: use the new certified by homebridge badge in the readme
+- chore(deps): update the antfu eslint config to v11
 
 ## v1.8.2 (2026-12-27)
 

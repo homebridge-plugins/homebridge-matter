@@ -495,8 +495,7 @@ export class RoboticVacuumAccessory extends BaseMatterAccessory {
         'Kitchen',
         'Bedroom',
         'Bathroom',
-      ][id] || `Area ${id}`,
-    )
+      ][id] || `Area ${id}`)
     this.logInfo(`selecting areas: ${areaNames.join(', ')}`)
 
     // Example: Validate that all requested areas exist
@@ -657,8 +656,7 @@ export class RoboticVacuumAccessory extends BaseMatterAccessory {
         'Kitchen',
         'Bedroom',
         'Bathroom',
-      ][id] || `Area ${id}`,
-    )
+      ][id] || `Area ${id}`)
     this.logInfo(`selected areas updated to: ${areaNames.join(', ') || 'All Areas'}`)
   }
 
