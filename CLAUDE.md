@@ -20,7 +20,7 @@ Unit tests mock the Matter API, so a device matter.js rejects still passes them.
 
 - Give the bridge a `"matter": { "port": … }` block in `config.json`, and load the plugin with `-P <dir>` where `<dir>/@homebridge-plugins/homebridge-matter` links to this repo. Run with `-D` for debug logs.
 - Look for `violates device type requirements`, `invalid … adjusted` and `Unhandled Error` lines. Composed device types (energy devices especially) list exactly which attribute or feature a part is missing.
-- ⚠️ Use a **fresh storage folder** after changing a device's state. A restored accessory keeps its cached state, so the new `clusters` never reach it and the old error stays.
+- ⚠️ Use a **fresh storage folder** after changing a device's state. A restored accessory keeps its cached state, so a changed value may not reach it. A new cluster without handlers, such as `powerSource`, only arrives at the second start: the first one still logs the old error, plus `the device type has no … cluster, so its state was left out`.
 
 ## Architecture
 

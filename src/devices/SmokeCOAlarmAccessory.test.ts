@@ -33,8 +33,9 @@ function build(config?: Record<string, unknown>) {
   const device = config === undefined
     ? new SmokeCOAlarmAccessory(api, log)
     : new SmokeCOAlarmAccessory(api, log, { platform: 'Matter', ...config } as PlatformConfig)
-  const smokeCoAlarm = device.toAccessory().clusters?.smokeCoAlarm as Record<string, unknown>
-  return { log, smokeCoAlarm }
+  const accessory = device.toAccessory()
+  const smokeCoAlarm = accessory.clusters?.smokeCoAlarm as Record<string, unknown>
+  return { accessory, log, smokeCoAlarm }
 }
 
 describe('default configuration', () => {
@@ -93,5 +94,38 @@ describe('impossible combinations', () => {
     expect(vi.mocked(log.warn).mock.calls.join(' ')).toContain('at least one alarm')
     expect(smokeCoAlarm.smokeState).toBe(0)
     expect(smokeCoAlarm.coState).toBe(0)
+  })
+})
+
+/**
+ * Matter requires a power source on a smoke/co alarm. Without one, matter.js
+ * logs "violates device type requirements" at every start.
+ */
+describe('the power source', () => {
+  it.each([
+    ['a combined alarm', {}],
+    [
+      'a co-only alarm',
+      { smokeSensorRemoveSmokeAlarm: true },
+    ],
+    [
+      'a smoke-only alarm',
+      { smokeSensorRemoveCoAlarm: true },
+    ],
+  ])('is an active battery on %s', (_name, config) => {
+    const { accessory } = build(config)
+
+    expect(accessory.clusters?.powerSource).toMatchObject({
+      status: 1,
+      description: 'Battery',
+      batPercentRemaining: 200,
+    })
+  })
+
+  it('is on the accessory itself, as parts would add a mains power source', () => {
+    const { accessory } = build({})
+
+    expect(accessory.clusters?.powerSource).toBeDefined()
+    expect(accessory.parts).toBeUndefined()
   })
 })

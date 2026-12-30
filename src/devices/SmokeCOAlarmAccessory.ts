@@ -64,6 +64,22 @@ export class SmokeCOAlarmAccessory extends BaseMatterAccessory {
 
       clusters: {
         smokeCoAlarm,
+
+        // Matter requires a smoke/co alarm to say how it is powered, and
+        // matter.js logs a device type warning at every start without it. It
+        // belongs here on the accessory, not in `parts`: Homebridge gives an
+        // accessory with parts a mains power source of its own, which would be
+        // wrong for a battery alarm. See ContactSensorAccessory for keeping the
+        // level updated, and update `batteryAlert` above along with it.
+        powerSource: {
+          status: 1, // 0 = Unspecified, 1 = Active, 2 = Standby, 3 = Unavailable
+          order: 0, // Primary power source
+          description: 'Battery',
+          batPercentRemaining: 200, // 0-200, where 200 = 100% (0.5% increments)
+          batChargeLevel: 0, // 0 = Ok, 1 = Warning, 2 = Critical
+          batReplaceability: 2, // 0 = Unspecified, 1 = Not replaceable, 2 = User replaceable
+          batReplacementNeeded: false,
+        },
       },
     })
 
