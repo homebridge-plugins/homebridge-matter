@@ -12,6 +12,7 @@ All notable changes to `@homebridge-plugins/homebridge-matter` will be documente
 - fix(smoke-alarm): add the battery power source that matter requires
 - feat(ui): use the shared settings page of the homebridge plugins
 - chore: remove ts-node, which nothing uses
+- ci: use the same release workflow as the other plugins
 
 ## v1.8.2 (2026-12-27)
 

@@ -78,10 +78,6 @@ jobs:
           # Add prerelease suffix
           npm version pre --preid=${{ steps.release-type.outputs.type }} --no-git-tag-version
 
-      - name: Build
-        if: steps.release-type.outputs.type != 'none'
-        run: npm run build
-
       - name: Publish to npm with OIDC
         if: steps.release-type.outputs.type != 'none'
         run: npm publish --tag ${{ steps.release-type.outputs.tag }} --provenance --access public
