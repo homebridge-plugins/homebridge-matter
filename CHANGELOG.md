@@ -8,6 +8,7 @@ All notable changes to `@homebridge-plugins/homebridge-matter` will be documente
 
 - docs: use the new certified by homebridge badge in the readme
 - chore(deps): update the antfu eslint config to v11
+- chore(github): let Dependabot check for updates once a month, with small updates together
 
 ## v1.8.2 (2026-12-27)
 
