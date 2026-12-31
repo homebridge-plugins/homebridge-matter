@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Commands
 
-- `npm run build` — clean `dist/`, run `tsc`, then copy `src/homebridge-ui` → `dist/homebridge-ui` (the `plugin-ui` step is required; UI assets are not compiled).
+- `npm run build` — clean `dist/`, run `tsc`, then the `plugin-ui` step copies `src/homebridge-ui` to `dist/homebridge-ui`, and makes the settings page out of the `ui` folder with `@bwp91/plugin-ui-kit` (this step is required).
 - `npm run lint` / `npm run lint:fix` — antfu/eslint config; runs in CI via `homebridge/.github/.github/workflows/eslint.yml`.
 - `npm run test` — vitest unit tests (`src/**/*.test.ts`). They build a device against a mocked `api.matter` and check what would be registered; they cannot tell whether matter.js accepts it.
 - `npm run changelog:sync` — fixes up the pending changelog section to list every unreleased commit in order.
@@ -67,7 +67,7 @@ RVC accessories (currently just `RoboticVacuumAccessory`) run as a **separate Ma
 
 ### Custom UI
 
-`src/homebridge-ui/` ships a minimal plugin-UI server (`server.js`) and `public/index.html`. The build copies the directory verbatim into `dist/homebridge-ui` — no TS compilation runs on it, so author UI files in plain JS/HTML.
+`src/homebridge-ui/` has a minimal plugin-UI server (`server.js`), which the build copies as it is, so write it in plain JS. The settings page itself is in `ui/`, in Vue and TypeScript. Its tabs, buttons and look come from `@bwp91/plugin-ui-kit`, and `npm run ui:preview` shows it in a browser.
 
 ## Conventions
 

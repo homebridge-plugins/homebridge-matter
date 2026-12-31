@@ -2,7 +2,7 @@
 
 All notable changes to `@homebridge-plugins/homebridge-matter` will be documented in this file.
 
-## v1.8.3 (Pending Release)
+## v1.9.0 (Pending Release)
 
 ### Changed
 
@@ -10,6 +10,7 @@ All notable changes to `@homebridge-plugins/homebridge-matter` will be documente
 - chore(deps): update the antfu eslint config to v11
 - chore(github): let Dependabot check for updates once a month, with small updates together
 - fix(smoke-alarm): add the battery power source that matter requires
+- feat(ui): use the shared settings page of the homebridge plugins
 
 ## v1.8.2 (2026-12-27)
 
