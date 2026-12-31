@@ -16,6 +16,7 @@ All notable changes to `@homebridge-plugins/homebridge-matter` will be documente
 - fix(ui): give the settings page the same look as in the other plugins
 - chore(github): use the default code scanning of github, without a workflow file
 - chore(lint): turn off three old rules for vue files
+- chore(deps): dependency updates
 
 ## v1.8.2 (2026-12-27)
 
