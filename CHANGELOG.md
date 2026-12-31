@@ -11,6 +11,7 @@ All notable changes to `@homebridge-plugins/homebridge-matter` will be documente
 - chore(github): let Dependabot check for updates once a month, with small updates together
 - fix(smoke-alarm): add the battery power source that matter requires
 - feat(ui): use the shared settings page of the homebridge plugins
+- chore: remove ts-node, which nothing uses
 
 ## v1.8.2 (2026-12-27)
 
